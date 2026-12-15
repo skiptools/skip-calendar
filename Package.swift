@@ -10,8 +10,8 @@ let package = Package(
         .library(name: "SkipCalendar", targets: ["SkipCalendar"]),
     ],
     dependencies: [
-        .package(url: "https://source.skip.tools/skip.git", from: "1.0.0"),
-        .package(url: "https://source.skip.tools/skip-kit.git", from: "1.0.0")
+        .package(url: "https://github.com/skiptools/skip.git", from: "1.0.0"),
+        .package(url: "https://github.com/skiptools/skip-kit.git", from: "1.0.0")
     ],
     targets: [
         .target(name: "SkipCalendar", dependencies: [
